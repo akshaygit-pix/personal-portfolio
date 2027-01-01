@@ -1,6 +1,8 @@
 
 This verification and validation example focuses on a concise engineering relevance: given numerous turbulence closures, how do we ascertain which turbulence closure to use, in order to predict a cooling rate (or anything related to temperature) which is reliable? 
 
+This here is a sanitized extension of my work study. The metrics quoted on LinkedIn are part of my work study and not reproduced in this study.  
+
 Let us say for now, I am looking at a slab of hot steel cooling down. When it cools down, different phase transformations might happen depending on different cooling or heat treatment processes. For ascertaining properties of steel, it is important to know the phase transformation temperature and the cooling rate from the starting temperature till then, because that, the microstructural transformation, determines the mechanical properties. JMAK and Koistinen-Marburger correlations exist for austenite to ferrite-pearlite-bainite and austenite to martensite transformations respectively. Now, I would want to know: given N turbulence models, which turbulence model predicts a reliable cooling rate close to trials, or which turbulence model predicts flow correctly and predicts a cooling rate different by some amount 'x', still decently close to trials?
 
 This is where piece-wise validation helps, when trials are not very practical. First, I validate the turbulence closure against flow using experimental literature references. Then I compare: how robust is that closure across different ranges and where do I stop trusting that closure and look for a different one? Then, finally, how do I quantify, that, given the flow aspect was reasonably well predicted by that closure, how much is the heat transfer off?
