@@ -7,21 +7,23 @@ Abbreviations:
 ROM - Reduced-Order Modelling
 CFD - Computational Fluid Dynamics
 V&V - Verification and Validation
-TU/e - Eindhoven university of technology
+TU/e - Eindhoven University of Technology
 
-## Current deliverables and projects:
+## Public projects:
 
-## Owned projects: 
+- Building on a fundamental level of study at work for axial flow forced convection cooling of steel rods, I have now published a sanitized case study. I have quantified metrics on LinkedIn for the work-based study and they are not reproduced in this study. Please refer to the folder: axial-flow-validation-flow-and-heat-transfer-rod/.
 
-## Primary deliverables:
+## Current deliverables and projects at work:
 
-- Wire rod cooling study (product portfolio development and study project): A comprehensive 1-D Finite Difference Method (FDM) model and a 3-D Computational Fluid Dynamics model (CFD) towards predicting the (volumetric) temperature history of wire coils in a coil cooling conveyor and predicting the temperature field of air at reduced-order conditions with phase-change approximations, respectively, using Conjugate Heat Transfer (CHT), under ambient conditions, supported with appropriate experimental work, towards achieving a variable range of mechanical properties for wire coils of different coils as per end-consumer requirements. 1-D model extended to accommodate coil-level radiation exchange with radiation shields to slow cooling rates. Attained 1.78% prediction error between 1-D, 3-D models and (preliminary) design-support experiments, supporting design of temperature control system for flexible variation in mechanical properties.
+- Wire rod cooling study (product portfolio development and study project): A comprehensive 1-D Finite Difference Method (FDM) model and a 3-D Computational Fluid Dynamics model (CFD) towards predicting the (volumetric) temperature history of wire coils in a coil cooling conveyor and predicting the temperature field of air at reduced-order conditions with phase-change approximations, respectively, using Conjugate Heat Transfer (CHT), under ambient conditions, supported with appropriate experimental work, towards achieving a variable range of mechanical properties for wire coils of different sizes and grades as per end-consumer requirements. 1-D model extended to accommodate coil-level radiation exchange with radiation shields to slow cooling rates. Attained 1.78% prediction error between 1-D, 3-D models and (preliminary) design-support experiments, supporting design of temperature control system for flexible variation in mechanical properties.
 
-- CFD subdomains for the wire rod cooling study: Conjugate Heat Transfer (CHT), basic geometry and mesh cleanup (Geometry: Boolean combine/subtract, enclosure, share topology; ANSYS Mechanical Meshing: Proximity meshing and basic inflation layer creation (for laminar flow)), basic solver study and choice (coupled vs SIMPLE, PRESTO1 over second-order for buoyant flows), S2S radiation
+- CFD subdomains for the wire rod cooling study: Conjugate Heat Transfer (CHT), basic geometry and mesh cleanup (Geometry: Boolean combine/subtract, enclosure, share topology; ANSYS Mechanical Meshing: Proximity meshing and basic inflation layer creation (for laminar flow)), basic solver study and choice (coupled vs SIMPLE, PRESTO! over second-order for buoyant flows), S2S radiation
  
 - Technoeconomic feasibility study of retrofitting coal-fired reheating furnaces: Enabling an exploratory technoeconomic feasibility study of retrofitting coal-fired reheating furnaces to gas-fired reheating furnaces using 0D modelling with CANTERA.
 
-- ROM subdomains for the technoeconomic feasibility study: CANTERA, CRECK mechanism developed by Stagni et al for ammonia combustion.
+- ROM subdomains for the technoeconomic feasibility study: Cantera, CRECK mechanism developed by Stagni et al for ammonia combustion.
+
+- Fundamental study of axial flow forced convection comparing a couple of turbulence models to understand the effects of microscopic or local flow phenomena on the cooling rate prediction by different turbulence models/closures. 
  
 - Quenching study (first phase): study towards ensuring mechanical property consistency and a reduced water consumption across sizes and compositions.
 
@@ -35,7 +37,7 @@ TU/e - Eindhoven university of technology
 - 0D and 1D combustion modelling: Cantera
 - Experimental validation: Raman scattering, Lasers, Optics, Spectrometers, thermocouples and data loggers, pyrometers
 - CFD Tools: ANSYS Fluent, OpenFOAM (developing) 
-- Documentation: LATEX, Github, MS Office
+- Documentation: LaTeX, GitHub, MS Office
 - Soft skills: Stakeholder and on-site communication with integrity and transparency, developing skills in leadership, balancing rigor with practical needs
 
 ## Reflection
@@ -44,6 +46,7 @@ As I reflect on myself, I consistently find that critical thinking, verification
 
 ## Future vision:
 
-I aim to bridge industry and academia closer in the very long term, specializing mainly within my thermofluids specialization across departments and industrial sectors and contributing to industrial research through industry-academia PhD collaborations, both locally and globally. Over the years, I aim to move with very less seam across different levels/fidelities of thermofluids-based modelling and experimental work, with a touch on workflow automation. 
+I aim to bridge industry and academia closer in the very long term, specializing mainly within my thermofluids specialization across departments and industrial sectors and contributing to industrial research through industry-academia PhD collaborations, both locally and globally. Over the years, I aim to move more seamlessly across different levels/fidelities of thermofluids-based modelling and experimental work, with a touch on workflow automation, focusing on the end product. 
+
 
 
